@@ -1,0 +1,6 @@
+"use client";
+import { useState } from "react";
+import { FaLocationDot, FaPhone, FaRegClock } from "react-icons/fa6";
+import { HiOutlineMail } from "react-icons/hi";
+
+export function ContactContent(){const [sent,setSent]=useState(false);return <section className="contact-page section"><div className="contact-cards"><a href="https://maps.google.com/?q=%2301A%2CSt1007%2CSenSok%2CPhnom+Penh" target="_blank"><FaLocationDot/><span><small>VISIT US</small>#01A, St 1007, Sen Sok<br/>Phnom Penh, Cambodia</span></a><a href="tel:+85512359958"><FaPhone/><span><small>CALL US</small>012 359 958</span></a><a href="mailto:souvlaki.taverna88@gmail.com"><HiOutlineMail/><span><small>EMAIL US</small>souvlaki.taverna88@gmail.com</span></a><div><FaRegClock/><span><small>OPENING STATUS</small>Open now</span></div></div><form onSubmit={e=>{e.preventDefault();setSent(true)}}><p className="eyebrow">Send a message</p><h2>Let’s talk food.</h2><label>Name<input required name="name"/></label><label>Email<input required type="email" name="email"/></label><label>Message<textarea required name="message" rows="5"/></label><button className="button" type="submit">Send message</button>{sent&&<p className="form-success" role="status">Thanks! Your message is ready. For the fastest reply, call 012 359 958.</p>}</form></section>}

@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# local caches
+.npm-cache/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# local visual QA captures
+implementation-*.png
+
+# logs and OS files
+*.log
+.DS_Store
+Thumbs.db
